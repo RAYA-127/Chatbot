@@ -11,53 +11,78 @@ import robot from './robot.png'
 import user from './user.png'
 import { days } from './days'
 
+const mediaMap = {
+  clgpic: { src: clgpic, alt: "Raya's Favorite Pic", type: 'image' },
+  rayadance: { src: rayadance, alt: 'Raya Dance Video', type: 'video' },
+  anime: { src: anime, alt: 'Anime Video', type: 'video' },
+  betta: { src: betta, alt: 'Betta Video', type: 'video' },
+  chintu1: { src: chintu1, alt: 'Chintu 1', type: 'image' },
+  chintu2: { src: chintu2, alt: 'Chintu 2', type: 'image' },
+  rayafav: { src: rayafav, alt: 'Raya Birthday Video', type: 'video' },
+  lovely: { src: lovely, alt: 'Lovely Pic', type: 'image' },
+  'clgpic.jpeg': { src: clgpic, alt: "Raya's Favorite Pic", type: 'image' },
+  'rayadance.mp4': { src: rayadance, alt: 'Raya Dance Video', type: 'video' },
+  'anime.mp4': { src: anime, alt: 'Anime Video', type: 'video' },
+  'betta.mp4': { src: betta, alt: 'Betta Video', type: 'video' },
+  'chintu1.jpeg': { src: chintu1, alt: 'Chintu 1', type: 'image' },
+  'chintu2.jpeg': { src: chintu2, alt: 'Chintu 2', type: 'image' },
+  'rayafav.mp4': { src: rayafav, alt: 'Raya Birthday Video', type: 'video' },
+  'lovely.jpeg': { src: lovely, alt: 'Lovely Pic', type: 'image' }
+}
+
+const renderMessageContent = (msg) => {
+  const key = msg?.key || msg?.content || msg
+
+  if (msg?.type === 'image' || msg?.type === 'video') {
+    const media = mediaMap[key]
+
+    if (media?.type === 'image') {
+      return <img src={media.src} alt={media.alt} className="message-image" />
+    }
+
+    if (media?.type === 'video') {
+      return <video src={media.src} controls className="message-video" />
+    }
+  }
+
+  if (typeof msg === 'string' && mediaMap[msg]) {
+    const media = mediaMap[msg]
+
+    if (media.type === 'image') {
+      return <img src={media.src} alt={media.alt} className="message-image" />
+    }
+
+    if (media.type === 'video') {
+      return <video src={media.src} controls className="message-video" />
+    }
+  }
+
+  return <span>{msg?.content || msg || ''}</span>
+}
+
 const Message = ({ message: msg, sender: msg2, time }) => {
   const isUser = msg2 === 'user';
 
   return (
-    
     <div className={`message-row ${isUser ? 'user-row' : 'robot-row'}`}>
-
       {!isUser && (
         <div className="avatar-wrapper robot-avatar">
           <img src={robot} alt="AI Avatar" />
-          
         </div>
       )}
 
-
       <div className={`message-bubble ${isUser ? 'user-bubble' : 'robot-bubble'}`}>
         <div className="message-text">
-          {msg === 'clgpic.jpeg' ? (
-            <img src={clgpic} alt="Raya's Favorite Pic" className="message-image" />
-          ) : msg === 'rayadance.mp4' ? (
-            <video src={rayadance} controls className="message-video" />
-          ) : msg === 'betta.mp4' ? (
-            <video src={betta} controls className="message-video" />
-          ) : msg === 'anime.mp4' ? (
-            <video src={anime} controls className="message-video" />
-          ) : msg === 'chintu1.jpeg' ? (
-            <img src={chintu1} alt="Chintu 1" className="message-image" />
-          ) : msg === 'chintu2.jpeg' ? (
-            <img src={chintu2} alt="Chintu 2" className="message-image" />
-          ) : msg === 'rayafav.mp4' ? (
-            <video src={rayafav} controls className="message-video" />
-           ) : msg === 'lovely.jpeg' ? (
-             <img src={lovely} alt="Lovely Pic" className="message-image" />
-           ) : (
-             msg
-           )}
+          {renderMessageContent(msg)}
         </div>
         {time && <span className="message-time">{days(time).valueOf('HH:mm')}</span>}
       </div>
-
 
       {isUser && (
         <div className="avatar-wrapper user-avatar">
           <img src={user} alt="User Avatar" />
         </div>
       )}
-
     </div>
   )
 }
