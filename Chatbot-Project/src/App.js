@@ -2,39 +2,40 @@ import React, { useState } from 'react';
 import './App.css';
 import Button from './ChatBox/Button.jsx';
 import ArrayChat from './ChatBox/ArrayChat.jsx';
+import { days } from './ChatBox/days.js';
 
 function App() {
   const [chatMsgs, setChatMsgs] = useState([
-    // {
-    //   message: 'hello chatbot',
-    //   sender: 'user',
-    //   id: '104',
-    //   time: days().valueOf()
-    // },
-    // {
-    //   message: 'Ask me something...',
-    //   sender: 'chatbox',
-    //   id: '104',
-    //   time: days().valueOf()
-    // },
-    // {
-    //   message: 'hello! how can i help you',
-    //   sender: 'chatbox',
-    //   id: '105',
-    //   time: days().valueOf()
-    // },
-    // {
-    //   message: 'can you get me todays date?',
-    //   sender: 'user',
-    //   id: '106',
-    //   time: days().valueOf()
-    // },
-    // {
-    //   message: 'todays date is ' + new Date().toLocaleDateString(),
-    //   sender: 'chatbox',
-    //   id: '107',
-    //   time: days().valueOf()
-    // }
+    {
+      message: 'hello chatbot',
+      sender: 'user',
+      id: '104',  
+      time: days().valueOf()
+    },
+    {
+      message: 'Ask me something...',
+      sender: 'chatbox',
+      id: '104',
+      time: days().valueOf()
+    },
+    {
+      message: 'hello! how can i help you',
+      sender: 'chatbox',
+      id: '105',
+      time: days().valueOf()
+    },
+    {
+      message: 'can you get me todays date?',
+      sender: 'user',
+      id: '106',
+      time: days().valueOf()
+    },
+    {
+      message: 'todays date is ' + new Date().toLocaleDateString(),
+      sender: 'chatbox',
+      id: '107',
+      time: days().valueOf()
+    }
   ]);
 
   return (
