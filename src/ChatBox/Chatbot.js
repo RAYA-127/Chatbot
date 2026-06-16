@@ -24,8 +24,9 @@ const Chatbot = {
           "16)betta tell me truths about me \n" +
           "17)when did we first met (or) when did we first met my life\n" +
           "18)betta give me flower link \n" +
-          "19)betta tell me your story \n" +
-          "20)betta tell me one story \n"
+          "19)betta tell me your story \n" 
+        
+          
       };
     }
     if (msg.includes('hi') || msg.includes('hey')) {
@@ -111,7 +112,7 @@ const Chatbot = {
     if (msg.includes('say sorry') || msg.includes('say sorry to me')) {
       return { type: 'text', content: 'sorry nanna sorry bangaram💖' };
     }
-    if (msg.includes('story') || msg.includes('eee')) {
+    if (msg.includes('betta tell me your story') || msg.includes('tell me your story')) {
       return {
         type: 'text',
         content:
