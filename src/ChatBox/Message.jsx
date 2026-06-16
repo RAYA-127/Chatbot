@@ -72,8 +72,9 @@ const Message = ({ message: msg, sender: msg2, time }) => {
       )}
 
       <div className={`message-bubble ${isUser ? 'user-bubble' : 'robot-bubble'}`}>
-        <div className="message-text">
+        <div className="message-text"><p style={{ whiteSpace: 'pre-line' }}>
           {renderMessageContent(msg)}
+        </p>
         </div>
         {time && <span className="message-time">{days(time).valueOf('HH:mm')}</span>}
       </div>
