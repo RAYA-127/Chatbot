@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/Chatbot/static/css/main.056fd66a.css",
-    "main.js": "/Chatbot/static/js/main.16e80d46.js",
+    "main.js": "/Chatbot/static/js/main.8dbb5285.js",
     "static/js/453.d190040c.chunk.js": "/Chatbot/static/js/453.d190040c.chunk.js",
     "static/media/rayadance.mp4": "/Chatbot/static/media/rayadance.38ef9b4aa8435395838a.mp4",
     "static/media/betta.mp4": "/Chatbot/static/media/betta.d77c7582abb7af892752.mp4",
@@ -15,11 +15,11 @@
     "static/media/robot.png": "/Chatbot/static/media/robot.e3cc9cd2a702b7456037.png",
     "index.html": "/Chatbot/index.html",
     "main.056fd66a.css.map": "/Chatbot/static/css/main.056fd66a.css.map",
-    "main.16e80d46.js.map": "/Chatbot/static/js/main.16e80d46.js.map",
+    "main.8dbb5285.js.map": "/Chatbot/static/js/main.8dbb5285.js.map",
     "453.d190040c.chunk.js.map": "/Chatbot/static/js/453.d190040c.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.056fd66a.css",
-    "static/js/main.16e80d46.js"
+    "static/js/main.8dbb5285.js"
   ]
 }
