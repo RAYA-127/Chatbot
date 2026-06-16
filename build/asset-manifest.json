@@ -1,25 +1,25 @@
 {
   "files": {
-    "main.css": "/Rayabot/static/css/main.056fd66a.css",
-    "main.js": "/Rayabot/static/js/main.b2498bd4.js",
-    "static/js/453.d190040c.chunk.js": "/Rayabot/static/js/453.d190040c.chunk.js",
-    "static/media/rayadance.mp4": "/Rayabot/static/media/rayadance.38ef9b4aa8435395838a.mp4",
-    "static/media/betta.mp4": "/Rayabot/static/media/betta.d77c7582abb7af892752.mp4",
-    "static/media/rayafav.mp4": "/Rayabot/static/media/rayafav.bca6936bb7d859053fd4.mp4",
-    "static/media/anime.mp4": "/Rayabot/static/media/anime.a53b18a84a583388c194.mp4",
-    "static/media/chintu2.jpeg": "/Rayabot/static/media/chintu2.685f556304d9db09e07c.jpeg",
-    "static/media/user.png": "/Rayabot/static/media/user.49ff1ad95cc416cab947.png",
-    "static/media/clgpic.jpeg": "/Rayabot/static/media/clgpic.fbab611ef62b55d71e03.jpeg",
-    "static/media/lovely.jpeg": "/Rayabot/static/media/lovely.d20bb7ecf1a89e896c83.jpeg",
-    "static/media/chintu1.jpeg": "/Rayabot/static/media/chintu1.e0a9b8437b2c5ff6b6e4.jpeg",
-    "static/media/robot.png": "/Rayabot/static/media/robot.e3cc9cd2a702b7456037.png",
-    "index.html": "/Rayabot/index.html",
-    "main.056fd66a.css.map": "/Rayabot/static/css/main.056fd66a.css.map",
-    "main.b2498bd4.js.map": "/Rayabot/static/js/main.b2498bd4.js.map",
-    "453.d190040c.chunk.js.map": "/Rayabot/static/js/453.d190040c.chunk.js.map"
+    "main.css": "/Chatbott/static/css/main.056fd66a.css",
+    "main.js": "/Chatbott/static/js/main.e011180c.js",
+    "static/js/453.d190040c.chunk.js": "/Chatbott/static/js/453.d190040c.chunk.js",
+    "static/media/rayadance.mp4": "/Chatbott/static/media/rayadance.38ef9b4aa8435395838a.mp4",
+    "static/media/betta.mp4": "/Chatbott/static/media/betta.d77c7582abb7af892752.mp4",
+    "static/media/rayafav.mp4": "/Chatbott/static/media/rayafav.bca6936bb7d859053fd4.mp4",
+    "static/media/anime.mp4": "/Chatbott/static/media/anime.a53b18a84a583388c194.mp4",
+    "static/media/chintu2.jpeg": "/Chatbott/static/media/chintu2.685f556304d9db09e07c.jpeg",
+    "static/media/user.png": "/Chatbott/static/media/user.49ff1ad95cc416cab947.png",
+    "static/media/clgpic.jpeg": "/Chatbott/static/media/clgpic.fbab611ef62b55d71e03.jpeg",
+    "static/media/lovely.jpeg": "/Chatbott/static/media/lovely.d20bb7ecf1a89e896c83.jpeg",
+    "static/media/chintu1.jpeg": "/Chatbott/static/media/chintu1.e0a9b8437b2c5ff6b6e4.jpeg",
+    "static/media/robot.png": "/Chatbott/static/media/robot.e3cc9cd2a702b7456037.png",
+    "index.html": "/Chatbott/index.html",
+    "main.056fd66a.css.map": "/Chatbott/static/css/main.056fd66a.css.map",
+    "main.e011180c.js.map": "/Chatbott/static/js/main.e011180c.js.map",
+    "453.d190040c.chunk.js.map": "/Chatbott/static/js/453.d190040c.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.056fd66a.css",
-    "static/js/main.b2498bd4.js"
+    "static/js/main.e011180c.js"
   ]
 }
